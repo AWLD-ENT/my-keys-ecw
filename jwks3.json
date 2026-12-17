@@ -1,6 +1,6 @@
 {
 "keys": [
-    "kty": "RSA",
+   { "kty": "RSA",
     "e": "AQAB",
     "use": "sig",
     "kid": "key-3",
